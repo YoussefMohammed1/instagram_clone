@@ -1,0 +1,153 @@
+/* ===== Desktop ===== */
+.outgoing_msg {
+    clear: both;
+    float: right;
+    margin-bottom: 10px;
+}
+
+.incoming_msg {
+    clear: both;
+    float: left;
+    margin-bottom: 10px;
+}
+
+.outgoing_msg .sent_msg p {
+    background-color: rgb(137, 211, 137);
+    border-radius: 5px;
+    padding: 0 5px;
+}
+
+.incoming_msg .incoming_msg_img img {
+    width: 30px;
+    height: 30px;
+}
+
+.incoming_msg .incoming_msg_img {
+    display: flex;
+    align-items: end;
+}
+
+.incoming_msg .received_msg p {
+    background-color: rgb(174, 174, 174);
+    width: fit-content;
+    padding: 0 10px;
+    border-radius: 5px;
+}
+
+.main_chat {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    height: 450px;
+}
+
+.main_chat .left_side {
+    width: 200px;
+    border-right: 1px solid;
+    height: 100%;
+}
+
+.main_chat .left_side .friends_name {
+    margin-top: 10px;
+    text-align: center;
+    background-color: #ddd;
+    padding: 20px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.main_chat .right_side {
+    background-color: rgb(255, 255, 255);
+    flex-grow: 1;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.main_chat .right_side .chat {
+    height: 400px;
+    position: relative;
+    overflow-y: auto;
+    padding: 10px;
+}
+
+.send_message_form {
+    display: flex;
+    justify-content: space-between;
+}
+
+.type_msg {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 10px;
+}
+
+.type_msg input {
+    width: 85%;
+}
+
+/* ===== Mobile / WhatsApp style ===== */
+@media (max-width: 767px) {
+    .main_chat {
+        flex-direction: column;
+        height: 100vh;
+        gap: 0;
+    }
+
+    .main_chat .left_side {
+        width: 100%;
+        height: 100%;
+        border-right: 0;
+        overflow-y: auto;
+    }
+
+    .main_chat .right_side {
+        width: 100%;
+        position: absolute;
+        height: 93vh;
+        display: none;
+        flex-direction: column;
+        z-index: 5;
+    }
+
+    .main_chat.show_chat .right_side {
+        display: flex;
+    }
+    .main_chat.show_chat .left_side {
+        display: none;
+    }
+
+    .main_chat .right_side .chat {
+        flex-grow: 1;
+        overflow-y: auto;
+        padding-bottom: 10px;
+        height: 75vh;
+    }
+
+    .type_msg {
+        position: sticky;
+        bottom: 0;
+        background-color: #fff;
+        z-index: 10;
+    }
+
+    .type_msg input {
+        width: calc(100% - 90px);
+    }
+
+    /* Arrow back button */
+    .back_arrow {
+        display: flex;
+        align-items: center;
+        padding: 10px;
+        cursor: pointer;
+        background: #ddd;
+        border-bottom: 1px solid #ccc;
+    }
+    .back_arrow span {
+        font-size: 20px;
+        margin-right: 10px;
+    }
+}

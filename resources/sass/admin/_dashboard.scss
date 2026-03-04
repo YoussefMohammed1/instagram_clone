@@ -1,0 +1,43 @@
+h1.main_title {
+
+    padding: 5px 30px;
+    margin: 0 auto;
+    font-weight: bold;
+    color: #938b8b;
+    border-radius: 10px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.dashboard {
+    margin-top: 40px;
+    .stat {
+        background-color: var(--color);
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        padding: 20px 5px;
+        border-radius: 10px;
+        margin-bottom: 10px;
+        i {
+            font-size: 30px;
+            color: white;
+        }
+
+        .info {
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+
+
+            a {
+                display: block;
+                text-align: center;
+                text-decoration: none;
+                color: white;
+                font-size: 40px;
+            }
+        }
+    }
+}
+

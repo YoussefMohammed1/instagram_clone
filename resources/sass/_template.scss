@@ -1,0 +1,49 @@
+body {
+    font-family: "Roboto", sans-serif;
+    background-color: #f2f3f5;
+}
+
+a {
+    text-decoration: none;
+}
+
+.content {
+    position: relative;
+    left: 130px;
+}
+
+@media (min-width: 992px) {
+    .container, .container-lg, .container-md, .container-sm {
+        max-width: 900px;
+    }
+}
+
+@media (min-width: 991px) and (max-width: 1300px) {
+    .container {
+        max-width: 600px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991PX) {
+    .container, .container-md, .container-sm {
+        max-width: 620px;
+    }
+}
+
+@media (max-width: 991px) {
+    .content {
+        left: 25px;
+    }
+}
+
+@media (max-width: 790px) {
+    .content {
+        left: 35px;
+    }
+}
+
+@media (max-width: 767px) {
+    .content {
+        left: 0px;
+    }
+}

@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.move {
+    position: absolute;
+    background: #0075ff;
+    width: 50%;
+    height: 100%;
+    right: 0;
+    top: 0;
+    transition: all 0.5s ease-in-out;
+}
+
+.login_sign span {
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #b8b8b8;
+    transition: all 0.5s ease-in-out;
+
+}
+
+.login_sign span.selected {
+    color: #0075ff;
+}

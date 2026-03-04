@@ -1,0 +1,217 @@
+ .create-container {
+    transition: .5s ease-out;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(0 0 0 / 60%);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    transform: rotateY(90deg);
+    transform-origin: left;
+    overflow: auto;
+}
+
+
+ .create-container .delete {
+    position: absolute;
+    background-color: black;
+    color: white;
+    padding: 5px 20px;
+    font-weight: bold;
+    right: 20px;
+    top: 20px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+@media(min-width: 768px) {
+     .create-box .form-of-caption {
+        overflow: hidden;
+    }
+}
+
+ .create-box .form-of-caption .result {
+    margin-top: 10px;
+    overflow: auto;
+    height: 95px;
+    background: #eaeaea;
+    padding: 10px;
+    display: none;
+}
+
+ .create-box .form-of-caption .result .box {
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+ .create-box .form-of-caption .result .box img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+ .create-box .form-of-caption .tags_name {
+    margin-top: 10px;
+    height: 95px;
+    overflow: auto;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 10px;
+}
+
+ .create-container .discared-menu {
+    background-color: white;
+    width: fit-content;
+    border-radius: 10px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 5px #c5c5c5;
+    display: none;
+}
+
+ .create-container .discared-menu .head {
+    padding: 10px 20px;
+    border-bottom: 1px solid #777;
+}
+
+ .create-container .discared-menu .btns {
+    padding: 10px 20px;
+}
+
+ .create-container .discared-menu .btns div {
+    cursor: pointer;
+    padding-bottom: 10px;
+}
+
+ .create-container .discared-menu .btns div.discared {
+    color: red;
+}
+
+ .create-container .title-of-create {
+    border-bottom: 1px solid;
+    position: relative;
+}
+
+ .create-container .title-of-create .move-btn {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 100%;
+    display: none;
+}
+
+ .create-container .create-box {
+    position: relative;
+    width: 760px;
+    height: 500px;
+    background-color: white;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 10px;
+    box-shadow: 0 0 5px #807b7b;
+}
+
+ .create-container .create-box .forms-of-post {
+    display: flex;
+    justify-content: space-between;
+}
+
+ .create-container .create-box button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100px;
+}
+
+ .create-container .create-box form {
+    display: none;
+}
+
+ .create-container .create-box form input[type = "file"] {
+    display: none;
+}
+
+ .create-container .create-box .forms-of-post {
+    height: calc(100% - 65px);
+}
+
+ .create-container .create-box .form-of-img {
+    width: 67%;
+    height: 100%;
+
+}
+
+ .create-container .create-box .form-of-caption {
+    padding: 10px;
+    width: 33%;
+    background-color: white;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+ .create-container .create-box .form-of-caption textarea {
+    height: 100px;
+}
+
+ .create-container .create-box .form-of-caption input {
+    position: absolute;
+    top: 12px;
+    right: 20px;
+}
+
+ .create-container .create-box .form-of-caption .puplish-user {
+    margin-bottom: 20px;
+}
+
+ .create-container .create-box .form-of-caption .puplish-user img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+ .create-container .create-box .form-of-img img,
+ .create-container .create-box .form-of-img video {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    z-index: 100;
+    left: 50%;
+    transform: translateX(-50%);
+    display: none;
+}
+
+@media(max-width:767px) {
+     .create-container .create-box {
+        max-width: calc(100% - 20px);
+        min-height: 300px;
+        top: 70px;
+        transform: translate(-50%);
+    }
+
+     .create-container .create-box .form-of-img,
+     .create-container .create-box .form-of-caption {
+        width: 100%;
+
+    }
+
+
+}
+
+@media(max-width:767px) {
+
+     .create-container .create-box .forms-of-post {
+        flex-direction: column;
+    }
+}
